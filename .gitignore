@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+TestResults/
+*.trx
+.env
+**/appsettings.Local.json
+deploy/terraform/**/.terraform/
+deploy/terraform/**/*.tfstate*
+BenchmarkDotNet.Artifacts/
+coverage/
